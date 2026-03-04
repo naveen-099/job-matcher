@@ -1,0 +1,28 @@
+{
+  "name": "job-matcher-backend",
+  "version": "1.0.0",
+  "description": "AI-powered job matcher with daily digest emails",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "author": "Naveen M",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.7.0",
+    "groq-sdk": "^0.3.3",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.3.3",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.8",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}

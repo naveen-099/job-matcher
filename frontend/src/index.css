@@ -1,0 +1,13 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --bg: #080d1a; --surface: #0e1526; --surface2: #151e30;
+  --border: #1c2840; --accent: #3b82f6; --accent2: #06b6d4;
+  --success: #10b981; --warning: #f59e0b; --danger: #ef4444;
+  --text: #f0f4ff; --text2: #8899bb; --text3: #3d5070;
+}
+body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fadeUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+@keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.5; } }
