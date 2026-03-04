@@ -201,15 +201,6 @@ Sample email subject:
 - `.env` file excluded from version control
 - Gmail App Password used instead of actual Gmail password
 - Rate limiting on all API endpoints
-
----
-
-## 👤 Author
-
-**Naveen M**  
-Senior Node.js Backend Engineer  
-[GitHub](https://github.com/naveen-099) · [LinkedIn](https://linkedin.com/in/your-profile)
-
 ---
 
 ## 📄 License
